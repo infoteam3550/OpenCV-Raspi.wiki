@@ -36,3 +36,17 @@ Ceci vous fera entrer dans l'interface de CMake
 
 Il faudra générer les options de configuration en faisant `c`, ce qui donnera un écran ressemblant à cela:
 
+![CMake Configure](http://i.imgur.com/cecVYGX.png)
+
+Afin d'augmenter la performance d'OpenCV, il faudra activer les options `ENABLE_VFPV3` et `ENABLE_NEON`, puis reconfigurer le projet deux fois en utilisant la touche `c`. Ensuite, il sera possible de faire la génération en utilisant la touche `g`. Il est possible qu'il y ait un avertissement disant:  
+>The source directory is the same as binary directory.  "make clean" may
+   damage the source tree.
+ Cet avertissement peut être ignoré avec la touche `e`.
+
+Il est maintenant le moment de compiler OpenCV, en sortant de CMake et en faisant:
+
+`sudo make -j4 install`
+
+La compilation peut prendre jusqu'à **2 heures**.
+
+Voilà! OpenCV et ajouté et peut être ajouté à Eclipse comme n'importe quelle bibliothèque.
