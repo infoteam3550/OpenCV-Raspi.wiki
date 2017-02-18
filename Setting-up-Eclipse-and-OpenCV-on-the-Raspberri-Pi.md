@@ -41,7 +41,8 @@ Il faudra générer les options de configuration en faisant `c`, ce qui donnera 
 Afin d'augmenter la performance d'OpenCV, il faudra activer les options `ENABLE_VFPV3` et `ENABLE_NEON`, puis reconfigurer le projet deux fois en utilisant la touche `c`. Ensuite, il sera possible de faire la génération en utilisant la touche `g`. Il est possible qu'il y ait un avertissement disant:  
 >The source directory is the same as binary directory.  "make clean" may
    damage the source tree.
- Cet avertissement peut être ignoré avec la touche `e`.
+ 
+Cet avertissement peut être ignoré avec la touche `e`.
 
 Il est maintenant le moment de compiler OpenCV, en sortant de CMake et en faisant:
 
