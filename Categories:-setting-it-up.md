@@ -1,0 +1,1 @@
+Wanna set up a new raspberry pi for building a vision? here are our wiki pages about how we set it up on our raspberry pi 3
